@@ -1,0 +1,4 @@
+This is an example of a short text file. 
+It is used for basic testing of reading data from the file system. 
+The file contains a small number of words to ensure 
+that the code logic works correctly even with minimal inputs.

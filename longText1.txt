@@ -1,0 +1,11 @@
+Modern software development requires a deep understanding of resource management and proper architecture. 
+When working with Node.js, it is crucial to become familiar with the FS (File System) module, 
+which allows interaction with the computer's file system. Asynchronous operation is the key to high performance, 
+as it enables the server to handle many requests simultaneously without waiting
+for slow input/output operations to complete.
+
+Furthermore, error handling is of paramount importance. 
+Every time you access an external file, there is a possibility that the file does not exist, 
+permissions are incorrect, or the disk is full. Using Try-Catch blocks or proper callback handling 
+ensures that the application does not crash in the event of an unexpected failure. As a project grows, 
+it is recommended to organize files into dedicated folders and maintain clear, meaningful file names.
